@@ -1,0 +1,4 @@
+openpyxl>=3.1
+matplotlib>=3.7   # only needed for: python3 scripts/reproduce.py --figures
+numpy>=1.24        # only needed for: python3 scripts/reproduce.py --figures
+Pillow>=9.0        # only needed for: python3 scripts/reproduce.py --figures
